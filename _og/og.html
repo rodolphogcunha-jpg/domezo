@@ -1,0 +1,70 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Figtree:wght@500;600&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:#F6F7F4;color:#1D2A2E;font-family:Figtree,sans-serif}
+.wrap{position:relative;width:1200px;height:630px;padding:64px 72px;box-sizing:border-box}
+.brand{display:flex;align-items:center;gap:14px;font:700 34px "Bricolage Grotesque";letter-spacing:-.03em}
+.brand svg{width:40px;height:40px}
+h1{margin:44px 0 0;font:500 78px/.96 "Bricolage Grotesque";letter-spacing:-.045em;width:640px}
+p{margin:28px 0 0;font:500 25px/1.4 Figtree;color:#5D6A6C;width:560px}
+.tags{position:absolute;left:72px;bottom:60px;display:flex;gap:12px}
+.tag{display:flex;align-items:center;gap:10px;font:600 20px Figtree;padding:9px 18px 9px 12px;border-radius:99px}
+.tag::before{content:"";width:14px;height:14px;border-radius:50%;background:currentColor}
+.a{background:#FBE7D2;color:#8A4F17} .b{background:#E1E4F6;color:#2E3778}
+.house-box{position:absolute;right:40px;top:150px;width:520px}
+.house .room rect{fill:#fff;stroke:#1D2A2E;stroke-width:1.4}
+.house .room text{font:500 11.5px Figtree;fill:#1D2A2E;text-anchor:middle}
+.house .shell{fill:none;stroke:#1D2A2E;stroke-width:2.2;stroke-linejoin:round}
+.house .ground{stroke:#1D2A2E;stroke-width:2.2}
+.house .water{fill:#C9CDF0;stroke:#1D2A2E;stroke-width:1.4}
+.house .wave{fill:none;stroke:#7FB6C9;stroke-width:1.5}
+.house .floor-label{font:600 12px Figtree;fill:#5D6A6C}
+.house .pulse{display:none}
+.house .room.a rect{fill:#FBE7D2} .house .room.b rect{fill:#E1E4F6} .house .room.both rect{fill:url(#both)}
+</style></head><body><div class="wrap">
+<div class="brand"><svg viewBox="0 0 32 32"><path d="M4 15 16 5l12 10v12H4z" fill="#1D2A2E"/><circle cx="16" cy="19" r="4" fill="#E39A52"/></svg>EqLar</div>
+<h1>A casa em ordem, sem relatório.</h1>
+<p>Tarefas, passagem de turno e ponto da equipe doméstica, num app de um toque.</p>
+<div class="tags"><span class="tag a">Turno da manhã, 06h às 14h</span><span class="tag b">Turno da tarde, 14h às 21h</span></div>
+<div class="house-box"><svg class="house"  data-step="3" viewBox="0 0 790 430" role="img" aria-label="Corte da casa mostrando qual doméstica cuida de cada ambiente">
+        <defs>
+          <pattern id="both" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+            <rect width="7" height="14" fill="#FBE7D2"/><rect x="7" width="7" height="14" fill="#E1E4F6"/>
+          </pattern>
+        </defs>
+        <!-- telhado -->
+        <path class="shell" d="M14 112 250 26 486 112"/>
+        <text class="floor-label" x="250" y="88" text-anchor="middle">2º andar</text>
+        <!-- sacadas -->
+        <g class="room a"><rect x="2" y="124" width="26" height="42" rx="2"/><rect class="pulse" x="2" y="124" width="26" height="42" fill="#E39A52"/></g>
+        <g class="room a"><rect x="2" y="174" width="26" height="42" rx="2"/><rect class="pulse" x="2" y="174" width="26" height="42" fill="#E39A52"/></g>
+        <!-- 2º andar -->
+        <g class="room a"><rect x="30" y="112" width="112" height="118"/><rect class="pulse" x="30" y="112" width="112" height="118" fill="#E39A52"/><text x="86" y="166">Suíte</text><text x="86" y="181">master</text></g>
+        <g class="room a"><rect x="142" y="112" width="44" height="118"/><rect class="pulse" x="142" y="112" width="44" height="118" fill="#E39A52"/><text x="164" y="175">Closet</text></g>
+        <g class="room a"><rect x="186" y="112" width="86" height="118"/><rect class="pulse" x="186" y="112" width="86" height="118" fill="#E39A52"/><text x="229" y="175">Suíte 2</text></g>
+        <g class="room a"><rect x="272" y="112" width="86" height="118"/><rect class="pulse" x="272" y="112" width="86" height="118" fill="#E39A52"/><text x="315" y="175">Suíte 3</text></g>
+        <g class="room a"><rect x="358" y="112" width="72" height="118"/><rect class="pulse" x="358" y="112" width="72" height="118" fill="#E39A52"/><text x="394" y="166">Escritório</text><text x="394" y="181">infantil</text></g>
+        <g class="room a"><rect x="430" y="112" width="40" height="118"/><rect class="pulse" x="430" y="112" width="40" height="118" fill="#E39A52"/><text x="450" y="175" font-size="10">Roup.</text></g>
+        <!-- 1º andar -->
+        <g class="room both"><rect x="30" y="230" width="118" height="120"/><rect class="pulse" x="30" y="230" width="118" height="120" fill="#4E5BA6"/><text x="89" y="295">Cozinha</text></g>
+        <g class="room b"><rect x="148" y="230" width="72" height="120"/><rect class="pulse" x="148" y="230" width="72" height="120" fill="#4E5BA6"/><text x="184" y="295">Lavanderia</text></g>
+        <g class="room b"><rect x="220" y="230" width="182" height="120"/><rect class="pulse" x="220" y="230" width="182" height="120" fill="#4E5BA6"/><text x="311" y="295">Sala</text></g>
+        <g class="room b"><rect x="402" y="230" width="68" height="120"/><rect class="pulse" x="402" y="230" width="68" height="120" fill="#4E5BA6"/><text x="436" y="295">Lavabo</text></g>
+                <!-- varanda -->
+        <g class="room b"><rect x="470" y="300" width="50" height="50"/><rect class="pulse" x="470" y="300" width="50" height="50" fill="#4E5BA6"/><text x="495" y="329" font-size="10">Varanda</text></g>
+        <!-- área gourmet -->
+        <path class="shell" d="M526 236H784"/>
+        <text class="floor-label" x="655" y="226" text-anchor="middle">Área gourmet</text>
+        <g class="room b"><rect x="526" y="242" width="88" height="108"/><rect class="pulse" x="526" y="242" width="88" height="108" fill="#4E5BA6"/><text x="570" y="300">Sala</text></g>
+        <g class="room b"><rect x="614" y="242" width="66" height="108"/><rect class="pulse" x="614" y="242" width="66" height="108" fill="#4E5BA6"/><text x="647" y="300">Cozinha</text></g>
+        <g class="room b"><rect x="680" y="242" width="52" height="108"/><rect class="pulse" x="680" y="242" width="52" height="108" fill="#4E5BA6"/><text x="706" y="300" font-size="10.5">Lavabo</text></g>
+        <g class="room b"><rect x="732" y="270" width="52" height="80"/><rect class="pulse" x="732" y="270" width="52" height="80" fill="#4E5BA6"/><text x="758" y="306" font-size="10">Banh.</text><text x="758" y="319" font-size="10">externo</text></g>
+        <!-- chão e piscina -->
+        <path class="ground" d="M0 350H530M770 350H790"/>
+        <path class="water" d="M530 350V402Q530 412 540 412H760Q770 412 770 402V350Z"/>
+        <path class="wave" d="M548 372q12-7 24 0t24 0 24 0 24 0 24 0 24 0 24 0 24 0 24 0"/>
+        <path class="wave" d="M560 390q12-7 24 0t24 0 24 0 24 0 24 0 24 0 24 0 24 0"/>
+        <text class="floor-label" x="650" y="430" text-anchor="middle">Piscina</text>
+        <text class="floor-label" x="250" y="372" text-anchor="middle">1º andar</text>
+      </svg></div>
+</div></body></html>
